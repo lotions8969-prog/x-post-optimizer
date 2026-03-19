@@ -115,9 +115,15 @@ export default function Home() {
                     <svg className="w-5 h-5 text-red-400 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
                     </svg>
-                    <div>
+                    <div className="flex-1">
                       <p className="font-medium text-red-300">エラーが発生しました</p>
                       <p className="text-red-400/70 text-sm mt-1">{error}</p>
+                      <button
+                        onClick={() => setError(null)}
+                        className="mt-3 text-xs text-red-400 underline hover:text-red-300"
+                      >
+                        閉じて再入力する
+                      </button>
                     </div>
                   </div>
                 </div>
